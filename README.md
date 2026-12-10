@@ -23,16 +23,16 @@ FRC teams choose alliance partners based on how other robots actually perform, s
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/gallery-1.png" alt="The scouting menu, the filled-in Setup page, and the Notes page with stability and aggression sliders" /><br /><sub>The guided match scouting flow</sub></td>
-    <td width="50%"><img src="docs/images/gallery-2.png" alt="The Auto page with the outcome dialog open, and the field map with logged shots" /><br /><sub>Tap-to-log scoring on the 2024 field map</sub></td>
+    <td width="50%"><img src="docs/images/gallery-1.png" alt="Three phone screens: the Select Scouting Type menu, the Setup page with student ID, match and team number fields, and the Notes page with stability and aggression sliders" /><br /><sub>The scouting menu, Setup page, and Notes page of the six-step match form</sub></td>
+    <td width="50%"><img src="docs/images/gallery-2.png" alt="Two phone screens of the Auto page: the Select Outcome dialog with Amp, Speaker, Success, and Failure, and the field map with logged shots and an Undo button" /><br /><sub>Tapping the field map opens an outcome dialog, then the shot appears on the map</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/gallery-3.png" alt="The Final page showing a QR code of the match record and the send and clear buttons" /><br /><sub>QR handoff and upload</sub></td>
-    <td width="50%"><img src="docs/images/gallery-4.png" alt="The pit scouting form filled in for team 11 with swerve drive selected" /><br /><sub>Pit scouting form</sub></td>
+    <td width="50%"><img src="docs/images/gallery-3.png" alt="Phone screen of the Final page with a large QR code, a Send Data to Firestore button, and a Clear All Data button" /><br /><sub>The Final page shows the match record as a QR code, with send and clear buttons</sub></td>
+    <td width="50%"><img src="docs/images/gallery-4.png" alt="Phone screen of the Pit Scouting form with team number, height, dimensions, and a drive train choice of swerve, tank, mecanum, or other" /><br /><sub>The pit scouting form with team number, size, and drive train fields</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/gallery-5.png" alt="Team 75's Blue Alliance profile, an event score chart, and per-match results" /><br /><sub>Live team lookup through The Blue Alliance</sub></td>
-    <td width="50%"><img src="docs/images/gallery-6.png" alt="Architecture diagram connecting the app to AsyncStorage, Firestore, the team server, and The Blue Alliance" /><br /><sub>How the app connects to its data sources</sub></td>
+    <td width="50%"><img src="docs/images/gallery-5.png" alt="Three phone screens: the RoboRaiders team profile with event list, a Chart of Scores for the Brunswick Eruption event, and average and per-match results" /><br /><sub>The Blue Alliance lookup: team profile, an event score chart, and match results</sub></td>
+    <td width="50%"><img src="docs/images/gallery-6.png" alt="Architecture diagram linking the scout and the RoboWatch app to AsyncStorage, Cloud Firestore, the team server, and The Blue Alliance API" /><br /><sub>The app and the data sources it connects to</sub></td>
   </tr>
 </table>
 
@@ -90,6 +90,8 @@ On launch the app checks in with the team server. Outside the team's network you
 RoboWatch/
   App.jsx                 # entry point: splash screen, bottom tabs, navigation
   config.js               # reads the Blue Alliance key from .env
+  signin.jsx, main.jsx    # older Firebase sign-in screen and an earlier copy of App.jsx (not used by the app)
+  firebase.js             # shared Firebase setup (the screens do not import it yet)
   scouting/
     navigatescout.jsx     # scouting menu and team-server sign-in
     scout/pages/          # match form: setup, auto, teleop, endgame, notes, final
@@ -124,7 +126,7 @@ flowchart LR
 
 ## Author
 
-**Alaap Joshi** - Computer Science + Cognitive Science, Rutgers University-New Brunswick
+**Alaap Joshi** - Computer Science + Data Science, Rutgers University-New Brunswick
 [GitHub](https://github.com/alaapjoshi) | [LinkedIn](https://linkedin.com/in/alaapjoshi)
 
 ## License

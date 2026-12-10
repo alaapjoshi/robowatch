@@ -1,31 +1,17 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="brand.css" />
-<style>
-  .gallery { gap: 32px; }
-  .gallery h1 { font-size: 46px; }
-  .phone { width: 300px; }
-</style>
-</head>
-<body>
-<div class="gallery">
-  <div>
-    <div class="eyebrow">Auto and Teleop</div>
-    <h1>Tap the field to log every scoring attempt</h1>
-  </div>
-  <div class="body">
-    <div class="phones">
-      <div><div class="phone"><img src="screens/03-auto-dialog.png" alt="" /></div><div class="cap">Pick target and result</div></div>
-      <div><div class="phone"><img src="screens/04-auto-map.png" alt="" /></div><div class="cap">Logged shots on the map</div></div>
-    </div>
-    <div class="side">
-      <div class="card note"><h3>Tap a spot</h3><p>A gesture handler records the x/y of the tap on the 2024 field image.</p></div>
-      <div class="card note"><h3>Pick target and result</h3><p>Amp or Speaker, then Success or Failure. Undo removes the last shot.</p></div>
-      <div class="card note"><h3>Saved on the device</h3><p>Each page writes to AsyncStorage, so a closed app does not lose the match.</p></div>
-    </div>
-  </div>
-</div>
-</body>
-</html>
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="glass.css"><style>
+body{width:1600px;height:1000px}
+.hd h1{font-size:50px}
+.ph{padding:8px;border-radius:38px;flex:none}.ph img{display:block;height:600px;width:auto;border-radius:30px}
+.cap{text-align:center;font-size:21px;margin-top:14px}
+.phones{display:flex;gap:44px;align-items:flex-start}
+.side{display:flex;flex-direction:column;gap:22px;width:500px}
+.note{padding:26px 30px;border-radius:22px}.note h3{font-size:28px;font-weight:800;margin-bottom:8px}.note p{font-size:21px;line-height:1.45}
+.row{display:flex;gap:56px;align-items:center}
+</style></head><body><div class="page"><div class="hd"><h1>Tap the field to log every scoring attempt</h1><p class="muted">Pick Amp or Speaker, then Success or Failure, with undo.</p></div><div class="stage"><div class="row"><div class="phones">
+<div><div class="glass ph"><img src="screens/03-auto-dialog.png"></div><div class="cap muted">Pick target and result</div></div>
+<div><div class="glass ph"><img src="screens/04-auto-map.png"></div><div class="cap muted">Logged shots on the map</div></div>
+</div><div class="side">
+<div class="glass note"><h3>Tap a spot</h3><p class="muted">A gesture handler records the x/y of the tap on the 2024 field image.</p></div>
+<div class="glass note"><h3>Pick target and result</h3><p class="muted">Amp or Speaker, then Success or Failure. Undo removes the last shot.</p></div>
+<div class="glass note"><h3>Saved on the device</h3><p class="muted">Each page writes to AsyncStorage, so a closed app does not lose the match.</p></div>
+</div></div></div></div></body></html>
