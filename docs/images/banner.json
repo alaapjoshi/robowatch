@@ -1,0 +1,26 @@
+{
+ "title": "RoboWatch",
+ "eyebrow": "FRC scouting app",
+ "tagline": "Record robot performance and pit observations on your phone for FIRST Robotics Competition.",
+ "chips": [
+  "React Native",
+  "Expo",
+  "Firestore"
+ ],
+ "accent": "#38BDF8",
+ "stats": [
+  [
+   "49",
+   "commits"
+  ],
+  [
+   "6.1k",
+   "lines of code"
+  ],
+  [
+   "21",
+   "export fields"
+  ]
+ ],
+ "shot": "/Users/alaapjoshi/Developer/readme-redo/robowatch/docs/images/src/screens/04-auto-map.png"
+}
